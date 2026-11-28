@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Phones go straight to their store; everything else sees both links below.
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      if (ios) location.replace('https://apps.apple.com/app/id6823573157');
+      else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.swaynt.probablyhuman');
+    })();
+  </script>
+  <title>Probably Human — Swaynt</title>
+  <meta name="description" content="Probably Human: a swipe card story about proving you're human. For iPhone, iPad and Android.">
+  <meta property="og:title" content="Probably Human">
+  <meta property="og:description" content="Can you prove you're human? A swipe card story with 10 endings. For iPhone, iPad and Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://swaynt.com/probably-human/">
+  <meta property="og:image" content="https://swaynt.com/probably-human/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230a0a0a'/><text x='50' y='68' font-family='Georgia,serif' font-size='52' font-weight='bold' fill='white' text-anchor='middle'>S</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .stores { display: flex; flex-wrap: wrap; gap: 16px; }
+    .stores .hero-cta { margin-top: 0; }
+    .shot { width: 100%; max-width: 720px; height: auto; border-radius: 12px; margin-top: 56px; display: block; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <nav>
+      <a href="/" class="logo">Swaynt</a>
+      <div class="nav-links">
+        <a href="/about" class="nav-link">About</a>
+        <a href="/services" class="nav-link">Services</a>
+        <a href="/contact" class="nav-link">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="container">
+    <section class="page-header">
+      <h1 class="animate-up">Probably Human</h1>
+      <p class="animate-up">Can you prove you're human? A swipe card story with 10 endings.</p>
+    </section>
+  </div>
+
+  <div class="container">
+    <section class="page-content">
+      <div class="stores">
+        <a class="hero-cta" href="https://apps.apple.com/app/id6823573157">App Store</a>
+        <a class="hero-cta" href="https://play.google.com/store/apps/details?id=com.swaynt.probablyhuman">Google Play</a>
+      </div>
+      <img class="shot" src="share.png" alt="Probably Human: the System's monitor on the examiner's desk, the cast pinned to the wall" width="1024" height="500">
+    </section>
+  </div>
+
+  <div class="container">
+    <div class="divider"></div>
+  </div>
+
+  <div class="container">
+    <footer>
+      <div class="footer-left">
+        <div class="footer-copy">&copy; 2026 Swaynt LLC</div>
+        <div class="footer-address">75 E 3rd St, Sheridan, WY 82801</div>
+      </div>
+      <div class="footer-right">
+        <a href="/privacy/probably-human/" class="footer-link">Privacy Policy</a>
+        <a href="/terms/probably-human/" class="footer-link">Terms</a>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
